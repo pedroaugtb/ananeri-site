@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pedroaugtb.github.io/ananeri-site/sitemap.xml
+Sitemap: https://www.ananeri.org/sitemap.xml
