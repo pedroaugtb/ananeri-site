@@ -1,19 +1,41 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Página não encontrada • INAN</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada • Instituto Ana Néri (INAN)</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2f3f6e">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <main class="container" style="padding:50px 18px">
-    <div class="card">
-      <h1 style="margin:0 0 8px">Página não encontrada</h1>
-      <p style="margin:0 0 14px;color:var(--muted)">
-        O link pode estar incorreto ou a página foi movida.
-      </p>
-      <a class="btn primary" href="index.html">Voltar ao início</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Instituto Ana Néri — página inicial">
+        <img src="assets/img/logo.png" alt="" width="50" height="50">
+        <span class="brand-text">
+          <strong>Instituto Ana Néri</strong>
+          <span>Governador Valadares · MG</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container notfound">
+      <p class="big">404</p>
+      <h1>Página não encontrada</h1>
+      <p class="lead" style="margin:0 auto">O link pode estar incorreto ou a página foi movida. Que tal um destes caminhos?</p>
+      <div class="actions">
+        <a class="btn btn-primary btn-lg" href="index.html">Voltar ao início</a>
+        <a class="btn btn-outline btn-lg" href="atividades.html">Ver programação</a>
+        <a class="btn btn-outline btn-lg" href="contato.html">Contato</a>
+      </div>
     </div>
   </main>
 </body>

@@ -1,101 +1,136 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sobre • Instituto Ana Néri (INAN)</title>
-  <meta name="description" content="Conheça o Instituto Ana Néri (INAN)." />
+  <meta name="description" content="Conheça o Instituto Ana Néri (INAN): história, missão e dados institucionais. Governador Valadares — MG.">
+  <link rel="canonical" href="https://ananeri.org/sobre.html">
+  <meta name="theme-color" content="#2f3f6e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Instituto Ana Néri (INAN)">
+  <meta property="og:title" content="Sobre o Instituto Ana Néri (INAN)">
+  <meta property="og:description" content="Caridade espiritual, moral e material à luz da Doutrina Espírita.">
+  <meta property="og:url" content="https://ananeri.org/sobre.html">
+  <meta property="og:image" content="https://ananeri.org/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
   <script defer src="assets/js/main.js"></script>
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
-  <link rel="shortcut icon" href="favicon.ico">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="header">
+  <header class="header" data-header>
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <img src="assets/img/logo.svg" alt="Logo do Instituto Ana Néri" onerror="this.src='assets/img/logo.png'">
-        <div class="title">
-          <strong>Instituto Ana Néri (INAN)</strong>
-          <span>Governador Valadares — MG</span>
-        </div>
+      <a class="brand" href="index.html" aria-label="Instituto Ana Néri — página inicial">
+        <img src="assets/img/logo.png" alt="" width="50" height="50">
+        <span class="brand-text">
+          <strong>Instituto Ana Néri</strong>
+          <span>Governador Valadares · MG</span>
+        </span>
       </a>
 
-      <button class="nav-toggle" data-nav-toggle aria-label="Abrir menu">☰ Menu</button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="menu" aria-expanded="false">
+        <span class="burger" aria-hidden="true"></span><span class="sr-only">Abrir menu</span>
+      </button>
 
-      <nav class="nav" data-nav>
-        <a href="index.html">Início</a>
-        <a href="atividades.html">Atividades</a>
-        <a href="ajude.html">Ajude</a>
-        <a href="livros.html">Livros</a>
-        <a class="active" href="sobre.html">Sobre</a>
-        <a href="contato.html">Contato</a>
+      <nav class="nav" id="menu" data-nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="atividades.html">Atividades</a></li>
+          <li><a href="livros.html">Livraria</a></li>
+          <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-outline btn-sm live-link" data-live-link href="https://www.youtube.com/@instituto_ananeri/streams" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span><span data-live-text>Palestras ao vivo</span></a>
+          <a class="btn btn-gold btn-sm" href="ajude.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg>Ajude</a>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <div>
-            <span class="kicker"><span class="dot"></span> Quem somos</span>
-            <h1>Sobre o Instituto</h1>
-            <p>
-              O INAN nasceu como Grupo Espírita Ana Néri e evoluiu para abraçar novos projetos e ampliar seu impacto social,
-              com foco na caridade espiritual, moral e material, fundamentada no Evangelho à luz da Doutrina Espírita.
-            </p>
-
-            <div class="actions">
-              <a class="btn primary" href="atividades.html">Ver atividades</a>
-              <a class="btn" href="ajude.html">Apoiar projetos</a>
-            </div>
+    <section class="hero page-hero">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Quem somos</p>
+          <h1>Sobre o Instituto Ana Néri</h1>
+          <p class="lead">
+            O INAN nasceu como <strong>Grupo Espírita Ana Néri</strong> e evoluiu para abraçar novos projetos e ampliar
+            seu impacto social, com foco na caridade espiritual, moral e material, fundamentada no Evangelho
+            à luz da Doutrina Espírita.
+          </p>
+          <div class="actions mt-2">
+            <a class="btn btn-primary btn-lg" href="atividades.html">Conheça as atividades</a>
+            <a class="btn btn-outline btn-lg" href="ajude.html">Apoie os projetos</a>
           </div>
-
-          <aside class="hero-side">
-            <h3>Redes oficiais</h3>
-            <p style="margin:0;color:var(--muted)">
-              Acompanhe conteúdos e avisos pelos canais do Instituto.
-            </p>
-            <div class="actions" style="margin-top:12px">
-              <a class="btn" href="https://www.youtube.com/@instituto_ananeri" target="_blank" rel="noopener">YouTube</a>
-              <a class="btn" href="https://www.instagram.com/instituto_ananeri/" target="_blank" rel="noopener">Instagram</a>
-              <a class="btn" href="https://www.facebook.com/instituto.ananeri.gv" target="_blank" rel="noopener">Facebook</a>
-            </div>
-          </aside>
         </div>
+        <img class="badge-figure" src="assets/img/badge_37anos.png" width="402" height="402"
+             alt="Selo comemorativo: Instituto Ana Néri, 37 anos">
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <h2>Endereço e CNPJ</h2>
-        <div class="card">
-          <p style="margin:0">
-            <strong>Endereço:</strong> Av. Dr. Sérvulo Teixeira, 631 — Alto Esplanada, Governador Valadares — MG<br>
-            <strong>CNPJ:</strong> 38.513.644/0001-56
-          </p>
+        <div class="section-head center reveal">
+          <p class="eyebrow">Nossos pilares</p>
+          <h2>O que nos move</h2>
+        </div>
+        <div class="grid grid-3">
+          <article class="card feature-card reveal">
+            <span class="icon-badge"><svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg></span>
+            <h3>Caridade</h3>
+            <p>Caridade espiritual, moral e material, por meio dos passes, do diálogo fraterno e das ações de promoção social.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="icon-badge navy"><svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"/><path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"/></svg></span>
+            <h3>Estudo</h3>
+            <p>Estudo sério e contínuo da Doutrina Espírita e do Evangelho de Jesus, em grupos presenciais e online.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <span class="icon-badge navy"><svg class="ico ico-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M21.5 20a6.5 6.5 0 0 0-4-6"/></svg></span>
+            <h3>Acolhimento</h3>
+            <p>Uma casa de portas abertas, onde cada pessoa é recebida com respeito e fraternidade.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>Transmissões e estudos</h2>
-        <div class="card">
-          <p style="margin:0;color:var(--muted)">
-            Você pode acompanhar as palestras ao vivo e outros conteúdos diretamente no canal do Instituto.
-          </p>
-          <div class="actions" style="margin-top:12px">
-            <a class="btn primary" href="https://www.youtube.com/@instituto_ananeri/streams" target="_blank" rel="noopener">
-              Ver transmissões
-            </a>
-            <a class="btn" href="atividades.html#programacao">Ver programação</a>
+    <section class="section section-cream">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Dados institucionais</p>
+          <h2>Instituto Ana Néri (INAN)</h2>
+          <ul class="info-list mt-2">
+            <li>
+              <span class="icon-badge navy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+              <div><strong>Endereço</strong><address>Av. Dr. Sérvulo Teixeira, 631 — Alto Esplanada<br>Governador Valadares — MG · CEP 35064-004</address></div>
+            </li>
+            <li>
+              <span class="icon-badge navy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M7 11h10"/></svg></span>
+              <div><strong>CNPJ</strong><span>38.513.644/0001-56</span></div>
+            </li>
+            <li>
+              <span class="icon-badge navy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span>
+              <div><strong>Natureza</strong><span>Organização sem fins lucrativos, fundamentada na Doutrina Espírita</span></div>
+            </li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <span class="icon-badge"><svg class="ico ico-lg ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <h3>Transmissões e estudos</h3>
+          <p>Acompanhe as palestras ao vivo e outros conteúdos diretamente no canal do Instituto no YouTube.</p>
+          <div class="card-actions">
+            <a class="btn btn-primary" href="https://www.youtube.com/@instituto_ananeri/streams" target="_blank" rel="noopener">Ver transmissões</a>
+            <a class="btn btn-outline" href="atividades.html">Ver programação</a>
           </div>
         </div>
       </div>
@@ -103,16 +138,43 @@
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="small">
-        <strong>Instituto Ana Néri (INAN)</strong><br>
-        Governador Valadares — MG
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/img/logo.png" alt="" width="64" height="64" loading="lazy">
+        <p><strong>Instituto Ana Néri (INAN)</strong><br>Caridade, estudo e acolhimento fraterno à luz da Doutrina Espírita.</p>
+        <div class="social">
+          <a href="https://www.youtube.com/@instituto_ananeri" target="_blank" rel="noopener" aria-label="YouTube do INAN"><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.5 3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.5 31 31 0 0 0-.4-4.5zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+          <a href="https://www.instagram.com/instituto_ananeri/" target="_blank" rel="noopener" aria-label="Instagram do INAN"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/instituto.ananeri.gv" target="_blank" rel="noopener" aria-label="Facebook do INAN"><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2.2C16.6 2.1 15.4 2 14 2c-2.9 0-4.6 1.7-4.6 4.8v1.7H6.5V12h2.9v10H14V12h2.8l.5-3.5z"/></svg></a>
+        </div>
       </div>
-      <div class="small">
-        <a href="https://www.youtube.com/@instituto_ananeri" target="_blank" rel="noopener">YouTube</a> •
-        <a href="https://www.instagram.com/instituto_ananeri/" target="_blank" rel="noopener">Instagram</a> •
-        <a href="https://www.facebook.com/instituto.ananeri.gv" target="_blank" rel="noopener">Facebook</a>
+      <nav aria-label="Rodapé">
+        <h2 class="footer-title">Navegue</h2>
+        <ul class="footer-links">
+          <li><a href="atividades.html">Atividades</a></li>
+          <li><a href="livros.html">Livraria</a></li>
+          <li><a href="sobre.html">Sobre o INAN</a></li>
+          <li><a href="ajude.html">Como ajudar</a></li>
+          <li><a href="equipe.html">Seja voluntário(a)</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Palestras ao vivo</h2>
+        <ul class="footer-links">
+          <li>Domingos · 19h30</li>
+          <li>Segundas · 19h30</li>
+        </ul>
+        <p class="small mt-1">Horário de Brasília. Presencial e no YouTube.</p>
       </div>
+      <div>
+        <h2 class="footer-title">Endereço</h2>
+        <address>Av. Dr. Sérvulo Teixeira, 631<br>Alto Esplanada — Governador Valadares, MG<br>CEP 35064-004</address>
+        <a href="contato.html#mapa">Ver no mapa →</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Instituto Ana Néri · CNPJ 38.513.644/0001-56</span>
     </div>
   </footer>
 </body>

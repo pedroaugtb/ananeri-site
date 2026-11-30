@@ -1,77 +1,138 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Equipe • Instituto Ana Néri (INAN)</title>
-  <meta name="description" content="Equipe e voluntariado no Instituto Ana Néri (INAN)." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seja voluntário(a) • Instituto Ana Néri (INAN)</title>
+  <meta name="description" content="Voluntariado no Instituto Ana Néri (INAN): preencha o formulário e participe do trabalho fraterno.">
+  <link rel="canonical" href="https://ananeri.org/equipe.html">
+  <meta name="theme-color" content="#2f3f6e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Instituto Ana Néri (INAN)">
+  <meta property="og:title" content="Seja voluntário(a) • INAN">
+  <meta property="og:description" content="O INAN é sustentado por trabalho voluntário e fraterno. Venha fazer parte.">
+  <meta property="og:url" content="https://ananeri.org/equipe.html">
+  <meta property="og:image" content="https://ananeri.org/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
   <script defer src="assets/js/main.js"></script>
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" sizes="180x180">
-  <link rel="shortcut icon" href="favicon.ico">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="header">
+  <header class="header" data-header>
     <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <img src="assets/img/logo.svg" alt="Logo do Instituto Ana Néri" onerror="this.src='assets/img/logo.png'">
-        <div class="title">
-          <strong>Instituto Ana Néri (INAN)</strong>
-          <span>Equipe</span>
-        </div>
+      <a class="brand" href="index.html" aria-label="Instituto Ana Néri — página inicial">
+        <img src="assets/img/logo.png" alt="" width="50" height="50">
+        <span class="brand-text">
+          <strong>Instituto Ana Néri</strong>
+          <span>Governador Valadares · MG</span>
+        </span>
       </a>
 
-      <button class="nav-toggle" data-nav-toggle aria-label="Abrir menu">☰ Menu</button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="menu" aria-expanded="false">
+        <span class="burger" aria-hidden="true"></span><span class="sr-only">Abrir menu</span>
+      </button>
 
-      <nav class="nav" data-nav>
-        <a href="index.html">Início</a>
-        <a href="atividades.html">Atividades</a>
-        <a href="ajude.html">Ajude</a>
-        <a href="livros.html">Livros</a>
-        <a href="sobre.html">Sobre</a>
-        <a href="contato.html">Contato</a>
+      <nav class="nav" id="menu" data-nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="atividades.html">Atividades</a></li>
+          <li><a href="livros.html">Livraria</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn btn-outline btn-sm live-link" data-live-link href="https://www.youtube.com/@instituto_ananeri/streams" target="_blank" rel="noopener"><span class="live-dot" aria-hidden="true"></span><span data-live-text>Palestras ao vivo</span></a>
+          <a class="btn btn-gold btn-sm" href="ajude.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg>Ajude</a>
+        </div>
       </nav>
     </div>
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <div>
-            <span class="kicker"><span class="dot"></span> Voluntariado</span>
-            <h1>Equipe e colaboradores</h1>
-            <p>
-              O INAN é sustentado por trabalho voluntário e fraterno. Se você deseja contribuir, preencha o formulário e o Instituto entrará em contato. :contentReference[oaicite:14]{index=14}
-            </p>
-            <div class="actions">
-              <a class="btn primary" href="https://sites.google.com/ananeri.org/site/seja-volunt%C3%A1rio" target="_blank" rel="noopener">Quero ser voluntário</a>
-              <a class="btn" href="contato.html">Falar com o INAN</a>
-            </div>
+    <section class="hero page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="eyebrow">Voluntariado</p>
+          <h1>Seja voluntário(a)</h1>
+          <p class="lead">
+            O INAN é sustentado por trabalho voluntário e fraterno. Se você deseja contribuir,
+            preencha o formulário e o Instituto entrará em contato.
+          </p>
+          <div class="actions mt-2">
+            <a class="btn btn-primary btn-lg" href="https://sites.google.com/ananeri.org/site/seja-volunt%C3%A1rio" target="_blank" rel="noopener">Preencher formulário
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-outline btn-lg" href="contato.html">Falar com o INAN</a>
           </div>
+        </div>
 
-          <aside class="hero-side">
-            <h3>Como funciona</h3>
-            <p style="margin:0;color:var(--muted)">
-              Você marca as áreas de interesse e a equipe retorna quando houver necessidade.
-            </p>
-          </aside>
+        <div class="card">
+          <h3>Como funciona</h3>
+          <ol class="steps mt-1">
+            <li><div><strong>Preencha o formulário</strong><span>Conte um pouco sobre você.</span></div></li>
+            <li><div><strong>Marque suas áreas de interesse</strong><span>Escolha onde gostaria de ajudar.</span></div></li>
+            <li><div><strong>A equipe entra em contato</strong><span>Quando houver necessidade na área escolhida.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg>
+          <p>Também é possível ajudar com doações para o Projeto Pão Nosso. <a href="ajude.html">Veja as formas de ajudar →</a></p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="small"><strong>Instituto Ana Néri (INAN)</strong></div>
-      <div class="small">
-        <a href="https://www.instagram.com/instituto_ananeri/" target="_blank" rel="noopener">Instagram</a>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/img/logo.png" alt="" width="64" height="64" loading="lazy">
+        <p><strong>Instituto Ana Néri (INAN)</strong><br>Caridade, estudo e acolhimento fraterno à luz da Doutrina Espírita.</p>
+        <div class="social">
+          <a href="https://www.youtube.com/@instituto_ananeri" target="_blank" rel="noopener" aria-label="YouTube do INAN"><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.5 3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.5 31 31 0 0 0-.4-4.5zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+          <a href="https://www.instagram.com/instituto_ananeri/" target="_blank" rel="noopener" aria-label="Instagram do INAN"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/instituto.ananeri.gv" target="_blank" rel="noopener" aria-label="Facebook do INAN"><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2.2C16.6 2.1 15.4 2 14 2c-2.9 0-4.6 1.7-4.6 4.8v1.7H6.5V12h2.9v10H14V12h2.8l.5-3.5z"/></svg></a>
+        </div>
       </div>
+      <nav aria-label="Rodapé">
+        <h2 class="footer-title">Navegue</h2>
+        <ul class="footer-links">
+          <li><a href="atividades.html">Atividades</a></li>
+          <li><a href="livros.html">Livraria</a></li>
+          <li><a href="sobre.html">Sobre o INAN</a></li>
+          <li><a href="ajude.html">Como ajudar</a></li>
+          <li><a href="equipe.html">Seja voluntário(a)</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Palestras ao vivo</h2>
+        <ul class="footer-links">
+          <li>Domingos · 19h30</li>
+          <li>Segundas · 19h30</li>
+        </ul>
+        <p class="small mt-1">Horário de Brasília. Presencial e no YouTube.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Endereço</h2>
+        <address>Av. Dr. Sérvulo Teixeira, 631<br>Alto Esplanada — Governador Valadares, MG<br>CEP 35064-004</address>
+        <a href="contato.html#mapa">Ver no mapa →</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Instituto Ana Néri · CNPJ 38.513.644/0001-56</span>
     </div>
   </footer>
 </body>
